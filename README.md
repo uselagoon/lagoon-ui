@@ -1,3 +1,8 @@
+# Archiving of Lagoon UI v1
+
+We have stopped developing and supporting this version of the Lagoon UI and are archiving it.
+It will no longer be updated (for security or any other reason) or shipped. All future development of the Lagoon UI will take place in the [Lagoon UI v2 repository](https://github.com/uselagoon/lagoon-beta-ui).
+
 ## Lagoon UI
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/11770/badge)](https://www.bestpractices.dev/projects/11770)
